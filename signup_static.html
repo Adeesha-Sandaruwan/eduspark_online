@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign Up - EdusparkOnline</title>
+  <link rel="stylesheet" href="src/styles/style.css">
+  <link rel="stylesheet" href="src/styles/header.css">
+  <link rel="stylesheet" href="src/styles/footer.css">
+</head>
+<body>
+  <!-- Header (static) -->
+    <header id="header">
+
+        <div id="logo">
+            <img src="images/logo1.png" alt="Logo EdusparkOnline" id="logo1">
+        </div>
+
+        <ul class="nav-bar">
+            <li class="nav"><a href="index.html">Home</a></li>
+            <li class="nav"><a href="course-listing_static.html">Courses</a></li>
+            <li class="nav"><a href="events_static.html">Events</a></li>
+            <li class="nav"><a href="about_static.html">About Us</a></li>
+            <li class="nav"><a href="contact_static.html">Contact Us</a></li>
+        </ul>
+        <a href="#"><i class="fa fa-shopping-cart"></i></a>
+
+    <a href="login_static.html"><button id="log-in">LOG IN</button></a>
+
+    <a href="signup_static.html"><button id="sign-up">SIGN UP</button></a>
+
+    </header>
+
+
+  <main>
+    <section style="max-width:1000px; margin:0 auto; display:flex; gap:40px; padding: 40px 20px; flex-wrap:wrap;">
+      <div style="flex:1; min-width:300px; border:1px solid #ddd; border-radius:10px; padding:24px; box-shadow:0 6px 24px rgba(0,0,0,0.06);">
+        <h1>Create your account</h1>
+        <p style="color:#666">Join EdusparkOnline and start learning today.</p>
+        <form action="#" method="POST">
+          <label><strong>Full Name</strong></label>
+          <input type="text" name="name" placeholder="Your name" required style="width:100%; padding:10px; margin:8px 0;">
+          <label><strong>Email</strong></label>
+          <input type="email" name="email" placeholder="name@example.com" required style="width:100%; padding:10px; margin:8px 0;">
+          <label><strong>Username</strong></label>
+          <input type="text" name="username" placeholder="Choose a username" required style="width:100%; padding:10px; margin:8px 0;">
+          <label><strong>Password</strong></label>
+          <input type="password" name="password" placeholder="Create a password" required style="width:100%; padding:10px; margin:8px 0;">
+          <label><strong>Confirm Password</strong></label>
+          <input type="password" name="confirm" placeholder="Confirm password" required style="width:100%; padding:10px; margin:8px 0;">
+          <label style="font-size:14px;">
+            <input type="checkbox" required /> I agree to the Terms & Privacy Policy
+          </label>
+          <button type="submit" style="margin-top:12px; padding:10px 16px;">Create Account</button>
+        </form>
+        <div style="margin-top:16px;">
+          <button onclick="window.location.href='https://www.facebook.com/'" style="padding:10px 14px;">Sign up with Facebook</button>
+          <button onclick="window.location.href='https://www.google.com/'" style="padding:10px 14px; margin-left:10px;">Sign up with Google</button>
+        </div>
+        <p style="margin-top:16px;">Already have an account? <a href="login_static.html">Log in</a></p>
+      </div>
+
+      <div style="flex:1; min-width:300px;">
+        <img src="images/slide3.png" alt="signup" style="width:100%; height:auto; border-radius:10px; box-shadow:0 6px 24px rgba(0,0,0,0.06);">
+        <div style="margin-top:20px;">
+          <h2>Benefits of joining</h2>
+          <ul>
+            <li>Access to premium courses and resources</li>
+            <li>Track progress and earn certificates</li>
+            <li>Join community events and discussions</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <script src="src/js/form-validation.js"></script>
+  </main>
+
+  <footer>
+    <div id="containerr">
+      <img src="images/logo2.png" alt="Logo2" id="logo2">
+    </div>
+    <div class="bottom-bar">
+      <p>Copy rights @ EdusparksOnline All rights reserved.<br>Created By : MLB_01.02_01</p>
+    </div>
+  </footer>
+</body>
+</html>

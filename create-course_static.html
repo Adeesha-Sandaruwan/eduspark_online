@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Course - EdusparkOnline</title>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.7/css/all.css">
+    <link rel="stylesheet" href="src/styles/trainer-crud.css">
+    <link rel="stylesheet" href="src/styles/header.css">
+    <link rel="stylesheet" href="src/styles/footer.css">
+</head>
+
+<body>
+    <!-- Header -->
+     <!-- Header (static) -->
+    <header id="header">
+
+        <div id="logo">
+            <img src="images/logo1.png" alt="Logo EdusparkOnline" id="logo1">
+        </div>
+
+        <ul class="nav-bar">
+            <li class="nav"><a href="index.html">Home</a></li>
+            <li class="nav"><a href="course-listing_static.html">Courses</a></li>
+            <li class="nav"><a href="events_static.html">Events</a></li>
+            <li class="nav"><a href="about_static.html">About Us</a></li>
+            <li class="nav"><a href="contact_static.html">Contact Us</a></li>
+        </ul>
+        <a href="#"><i class="fa fa-shopping-cart"></i></a>
+
+    <a href="login_static.html"><button id="log-in">LOG IN</button></a>
+
+    <a href="signup_static.html"><button id="sign-up">SIGN UP</button></a>
+
+    </header>
+
+
+    <main>
+        <br><br><br>
+        <div class="addcourse">
+            <h2>Add new course</h2>
+            <form action="#" method="POST">
+                <input type="text" name="Cname" placeholder="Course Name" required><br>
+                <textarea name="C_Description" placeholder="Course Description" required></textarea>
+                <br>
+                <input type="text" name="C_category" placeholder="Course category" required>
+                <br>
+                <input type="text" name="C_image" placeholder="Image URL (e.g. images/courses/ai.png)" required><br>
+                <input type="text" name="Cbutton" placeholder="More Details Button URL" required>
+                <br>
+
+                <input type="submit" value="Add New Course">
+                <input type="reset" value="Reset">
+            </form>
+
+            <h3>Manage Courses (static preview)</h3>
+            <table>
+                <tr>
+                    <th>Course Name</th>
+                    <th>Description</th>
+                    <th>category</th>
+                    <th>Actions</th>
+                </tr>
+                <tr>
+                    <td>Artificial Intelligence</td>
+                    <td>Intro to AI & ML</td>
+                    <td>AI</td>
+                    <td class="action-buttons">
+                        <a href="course-update_static.html" class="edit-btn">Edit</a>
+                        <a href="#" class="delete-btn">Delete</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>JAVA Development</td>
+                    <td>Core Java</td>
+                    <td>Programming</td>
+                    <td class="action-buttons">
+                        <a href="course-update_static.html" class="edit-btn">Edit</a>
+                        <a href="#" class="delete-btn">Delete</a>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div id="containerr">
+            <img src="images/logo2.png" alt="Logo2" id="logo2">
+            <div id="footer-items">
+                <h3>Contact Us</h3>
+                <p>Email : info@EdusparkOnline.com</p>
+            </div>
+        </div>
+        <div class="bottom-bar">
+            <p>Copy rights @ EdusparksOnline All rights reserved.<br>Created By : MLB_01.02_01</p>
+        </div>
+    </footer>
+</body>
+
+</html>

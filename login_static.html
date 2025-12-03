@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  <link rel="stylesheet" href="src/styles/style.css">
+  <link rel="stylesheet" href="src/styles/header.css">
+  <link rel="stylesheet" href="src/styles/footer.css">
+  <link rel="stylesheet" href="src/styles/login.css">
+  <title>Eduspark Login</title>
+</head>
+
+<body>
+  <!-- Header -->
+  <!-- Header (static) -->
+    <header id="header">
+
+        <div id="logo">
+            <img src="images/logo1.png" alt="Logo EdusparkOnline" id="logo1">
+        </div>
+
+        <ul class="nav-bar">
+            <li class="nav"><a href="index.html">Home</a></li>
+            <li class="nav"><a href="course-listing_static.html">Courses</a></li>
+            <li class="nav"><a href="events_static.html">Events</a></li>
+            <li class="nav"><a href="about_static.html">About Us</a></li>
+            <li class="nav"><a href="contact_static.html">Contact Us</a></li>
+        </ul>
+        <a href="#"><i class="fa fa-shopping-cart"></i></a>
+
+    <a href="login_static.html"><button id="log-in">LOG IN</button></a>
+
+    <a href="signup_static.html"><button id="sign-up">SIGN UP</button></a>
+
+    </header>
+
+  <main>
+    <section style="max-width:1100px; margin: 0 auto; display:flex; gap:40px; padding: 40px 20px; align-items:flex-start; flex-wrap:wrap;">
+      <!-- Login Card -->
+      <div style="flex:1; min-width:300px; border:1px solid #ddd; border-radius:10px; padding:24px; box-shadow:0 6px 24px rgba(0,0,0,0.06);">
+        <h1 style="margin-top:0">Welcome back</h1>
+        <p style="color:#666">Log in with your account or continue with social login.</p>
+        <form id="loginForm" action="#" method="POST">
+          <label for="username"><strong>User Name</strong></label>
+          <input type="text" id="username" name="username" placeholder="Enter your username" required style="width:100%; padding:10px; margin:8px 0;">
+
+          <label for="password"><strong>Password</strong></label>
+          <input type="password" id="password" name="password" placeholder="Enter your password" required style="width:100%; padding:10px; margin:8px 0;">
+
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <a href="#">Forgot your password?</a>
+            <label style="font-size:14px;">
+              <input type="checkbox" name="remember" /> Remember me
+            </label>
+          </div>
+
+          <button type="submit" id="login1" style="margin-top:12px; padding:10px 16px;">Log In</button>
+        </form>
+
+        <div style="margin-top:16px;">
+          <button onclick="window.location.href='https://www.facebook.com/'" style="padding:10px 14px;">Continue with Facebook</button>
+          <button onclick="window.location.href='https://www.google.com/'" style="padding:10px 14px; margin-left:10px;">Continue with Google</button>
+          <button onclick="window.location.href='https://www.linkedin.com/'" style="padding:10px 14px; margin-left:10px;">Continue with LinkedIn</button>
+        </div>
+
+        <p style="margin-top:16px;">Don't have an account? <a href="signup_static.html">Sign up</a></p>
+      </div>
+
+      <!-- Visual / Info Panel -->
+      <div style="flex:1; min-width:300px;">
+        <img src="images/login.jpeg" alt="login illustration" style="width:100%; height:auto; border-radius:10px; box-shadow:0 6px 24px rgba(0,0,0,0.06);">
+        <div style="margin-top:20px;">
+          <h2>Access All Your Learning</h2>
+          <ul>
+            <li>Track course progress and achievements</li>
+            <li>Join live events and webinars</li>
+            <li>Personalized recommendations</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <script src="src/js/form-validation.js"></script>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div id="containerr">
+      <img src="images/logo2.png" alt="Logo2" id="logo2">
+      <div id="footer-items">
+        <h3>Contact Us</h3>
+        <p>Email : info@EdusparkOnline.com</p>
+      </div>
+    </div>
+    <div class="bottom-bar">
+      <p>Copy rights @ EdusparksOnline All rights reserved.<br>Created By : MLB_01.02_01</p>
+    </div>
+  </footer>
+</body>
+</html>

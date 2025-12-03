@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Course - EdusparkOnline</title>
+    <link rel="stylesheet" href="src/styles/trainer-crud.css">
+    <link rel="stylesheet" href="src/styles/header.css">
+    <link rel="stylesheet" href="src/styles/footer.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <!-- Header (static) -->
+    <header id="header">
+
+        <div id="logo">
+            <img src="images/logo1.png" alt="Logo EdusparkOnline" id="logo1">
+        </div>
+
+        <ul class="nav-bar">
+            <li class="nav"><a href="index.html">Home</a></li>
+            <li class="nav"><a href="course-listing_static.html">Courses</a></li>
+            <li class="nav"><a href="events_static.html">Events</a></li>
+            <li class="nav"><a href="about_static.html">About Us</a></li>
+            <li class="nav"><a href="contact_static.html">Contact Us</a></li>
+        </ul>
+        <a href="#"><i class="fa fa-shopping-cart"></i></a>
+
+    <a href="login_static.html"><button id="log-in">LOG IN</button></a>
+
+    <a href="signup_static.html"><button id="sign-up">SIGN UP</button></a>
+
+    </header>
+
+    <script src="src/js/home-header.js"></script>
+
+    <main>
+        <br><br><br>
+        <div class="updatecourse">
+            <h2>Update Course (static)</h2>
+            <form method="POST" action="#">
+                <input type="text" name="Cname" placeholder="Course Name" required value="Artificial Intelligence"><br>
+
+                <textarea name="C_Description" placeholder="Course Description" required>Introduction to AI and ML concepts.</textarea><br>
+
+                <input type="text" name="C_category" placeholder="Course Category" required value="AI"><br>
+
+                <input type="text" name="C_image" placeholder="Image URL" required value="images/courses/ai.png"><br>
+
+                <input type="text" name="Cbutton" placeholder="More Details Button URL" required value="#"><br>
+
+                <input type="submit" value="Update Course">
+            </form>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div id="containerr">
+            <img src="images/logo2.png" alt="Logo2" id="logo2">
+            <div id="footer-items">
+                <h3>Contact Us</h3>
+                <p>Email : info@EdusparkOnline.com</p>
+            </div>
+        </div>
+        <div class="bottom-bar">
+            <p>Copy rights @ EdusparksOnline All rights reserved.<br>Created By : MLB_01.02_01</p>
+        </div>
+    </footer>
+</body>
+
+</html>

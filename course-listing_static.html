@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - EdusparkOnline</title>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.7/css/all.css">
+    <link rel="stylesheet" href="src/styles/course-listing.css">
+    <link rel="stylesheet" href="src/styles/header.css">
+    <link rel="stylesheet" href="src/styles/footer.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <!-- Header (static) -->
+    <header id="header">
+
+        <div id="logo">
+            <img src="images/logo1.png" alt="Logo EdusparkOnline" id="logo1">
+        </div>
+
+        <ul class="nav-bar">
+            <li class="nav"><a href="index.html">Home</a></li>
+            <li class="nav"><a href="course-listing_static.html">Courses</a></li>
+            <li class="nav"><a href="events_static.html">Events</a></li>
+            <li class="nav"><a href="about_static.html">About Us</a></li>
+            <li class="nav"><a href="contact_static.html">Contact Us</a></li>
+        </ul>
+        <a href="#"><i class="fa fa-shopping-cart"></i></a>
+
+    <a href="login_static.html"><button id="log-in">LOG IN</button></a>
+
+    <a href="signup_static.html"><button id="sign-up">SIGN UP</button></a>
+
+    </header>
+
+
+    <script src="src/js/home-header.js"></script>
+    <script src="src/js/course-filter.js"></script>
+
+    <main>
+        <br><br><br>
+        <h1>Course Categories</h1>
+        <div class="container">
+            <div class="all-categories">
+                <a href="#" class="category">Graphic Design/ Digital Media</a>
+                <a href="#" class="category">AI & Machine learning</a>
+                <a href="#" class="category">Programming / Software Development</a>
+                <a href="#" class="category">UI / UX Design / Web Development</a>
+                <a href="#" class="category">Data Science / Data Analytics</a>
+            </div>
+
+            <div class="courses" id="course-cont">
+                <!-- Static representation of courses -->
+                <div class="course-card" data-tags="ai">
+                    <img src="images/courses/ai.png" alt="AI" width="300" height="220">
+                    <h3>Artificial Intelligence & Machine Learning</h3>
+                    <p>Introduction to AI & ML concepts and applications.</p>
+                </div>
+
+                <div class="course-card" data-tags="java">
+                    <img src="images/courses/java.png" alt="Java" width="300" height="220">
+                    <h3>JAVA Development</h3>
+                    <p>Core Java programming concepts for web and mobile.</p>
+                </div>
+
+                <div class="course-card" data-tags="design">
+                    <img src="images/courses/graphic.png" alt="Graphic" width="300" height="220">
+                    <h3>Graphics Design</h3>
+                    <p>Design principles and tools for graphics.</p>
+                </div>
+
+                <div class="course-card" data-tags="uiux">
+                    <img src="images/courses/ui.png" alt="UIUX" width="300" height="220">
+                    <h3>UI/UX Design</h3>
+                    <p>UX principles and interface design.</p>
+                </div>
+
+                <div class="course-card" data-tags="data">
+                    <img src="images/courses/data.png" alt="Data" width="300" height="220">
+                    <h3>Data Science</h3>
+                    <p>Data analysis and visualization.</p>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div id="containerr">
+            <img src="images/logo2.png" alt="Logo2" id="logo2">
+            <div id="footer-items">
+                <h3>Contact Us</h3>
+                <p>Email : info@EdusparkOnline.com</p>
+                <p>Phone : +94 117827682</p>
+            </div>
+            <div id="footer-items">
+                <h3>Quick Links</h3>
+                <ul id="list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="course-listing_static.html">Courses</a></li>
+                </ul>
+            </div>
+            <div id="footer-items">
+                <h3>Follow Us</h3>
+                <li id="social"><a href="#"><i class="fab fa-facebook"></i></a></li>
+                <li id="social"><a href="#"><i class="fab fa-twitter"></i></a></li>
+            </div>
+        </div>
+        <div class="bottom-bar">
+            <p>Copy rights @ EdusparksOnline All rights reserved.<br>Created By : MLB_01.02_01</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
